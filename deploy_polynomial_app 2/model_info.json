@@ -1,0 +1,34 @@
+{
+  "params": {
+    "q": 0.01,
+    "degree": 2,
+    "interaction_only": true,
+    "alpha": 400.0
+  },
+  "features": [
+    "log_tp",
+    "lake_tp",
+    "tp_anomaly",
+    "tp_rep_diff",
+    "agency",
+    "ca_filled",
+    "cl_filled",
+    "so4_filled",
+    "lake_ca",
+    "lake_cl",
+    "lake_so4",
+    "lat",
+    "lon",
+    "year",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "n_rows": 30938,
+  "n_lakes": 1297,
+  "cv_r2": 0.462,
+  "cv_mae_m": 0.957,
+  "cv_rmse_m": 1.307,
+  "residual_p10": -1.45,
+  "residual_p90": 1.56,
+  "sklearn_version": "1.9.1"
+}
